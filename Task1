@@ -1,0 +1,25 @@
+# Task 1: Writing Better Prompts  
+This task demonstrates how prompt clarity, specificity, and tone affect LLM behavior.  
+I took **3 vague/ineffective prompts** and rewrote them into **improved prompts**, then compared the outputs.  
+## Prompt Comparisons  
+| Prompt Type | Example Prompt | Output (Summary) | Notes |
+|-------------|----------------|------------------|-------|
+| Vague | Explain climate change | Long, general explanation with technical terms | Not suitable for kids |
+| Improved | Explain climate change in **3 bullet points for a 12-year-old student** | Simple, clear, 3 bullets | Matches target audience |
+| Prompt Type | Example Prompt | Output (Summary) | Notes |
+|-------------|----------------|------------------|-------|
+| Vague | Tell me about AI | Generic explanation, no examples | Too broad |
+| Improved | Give a **5-sentence overview of Artificial Intelligence with 1 real-life example** | Concise explanation + example (e.g., self-driving cars) | More useful and practical |
+| Prompt Type | Example Prompt | Output (Summary) | Notes |
+|-------------|----------------|------------------|-------|
+| Vague | Write a story | Random, long story, unfocused | No tone or target audience |
+| Improved | Write a **200-word story about a brave child who finds a secret garden, in a fun and simple tone for kids** | Engaging, structured, kid-friendly | Creative & audience-specific |---
+## Analysis  
+- **Vague prompts** → produce generic, unfocused, or overly technical answers.  
+- **Improved prompts** → produce clear, structured, and audience-relevant responses.  
+- Adding **specific instructions** (format, target audience, length, tone) makes the output **more useful**.  
+---
+**Conclusion:**  
+Better prompt design = better LLM behavior. Clarity, specificity, and context guide the AI to produce meaningful and usable outputs.  ---
+*Submitted by:* **Md Ameer**  
+*Internship ID:* SCT/SEP25/5822  
